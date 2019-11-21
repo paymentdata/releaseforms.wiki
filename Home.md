@@ -2,7 +2,7 @@ Welcome to the ReleaseForms wiki!
 
 The purpose of this project is to generate PCI Compliant releaseforms as changes are made.
 
-One solution is to capture the webhook payloads that Github publishes on `push` events, and render a template from that data.
+One solution is to capture the webhook payloads that Github publishes on `push` events, and render a template from that data. (this would be sufficient in a `CD`'ed environment)
 
 
 
