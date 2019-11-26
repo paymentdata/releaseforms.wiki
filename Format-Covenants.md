@@ -1,5 +1,3 @@
-# Pattern to generate nice forms:
-
 ## Managing bookkeeping on Biz Issues/Requirements and Engineering Fixes/Solutions:
 _(not unlike the golden rule of accounting)_
 * each **issue** has a succinct title explaining _why the change is needed_
